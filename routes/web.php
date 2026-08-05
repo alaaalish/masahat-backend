@@ -2,13 +2,13 @@
 
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\DevController;
+use App\Http\Controllers\FurnitureController;
 use App\Http\Controllers\MainController;
+use App\Http\Controllers\PersonalController;
 use App\Http\Controllers\SiteController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+//
 
 
 // Route::get('/about', function(){
@@ -157,16 +157,24 @@ Route::get('/', function () {
 
 // Route::get('/api/developer', [DevController::class, 'info']);
 
-Route::get('/', [SiteController::class, 'index'])->name('index');
+// Route::get('/', [SiteController::class, 'index'])->name('index');
 
 //singleAro -> object -> method
 //DubleAro => array => (key - value)
 // Dublecolum :: class::method , class
 // . - concatenation
 
-Route::get('/user/{name}/{year}', [SiteController::class, 'age'])->name('user.age');
+// Route::get('/user/{name}/{year}', [SiteController::class, 'age'])->name('user.age');
 
-Route::prefix('admin')->name('admin.')->group(function () {
+// Route::prefix('admin')->name('admin.')->group(function () {
 
-    Route::get('catrgories', [CategoryController::class, 'index'])->name('categories.index');
-});
+//     Route::get('catrgories', [CategoryController::class, 'index'])->name('categories.index');
+// });
+
+// Personal Website Routes
+Route::get('/', [PersonalController::class, 'index'])->name('personal.index');
+Route::get('/resume', [PersonalController::class, 'resume'])->name('personal.resume');
+Route::get('/projects', [PersonalController::class, 'projects'])->name('personal.projects');
+Route::get('/contact-us', [PersonalController::class, 'contact'])->name('personal.contact');
+
+Route::get('/furn' , [FurnitureController::class,'furn']);

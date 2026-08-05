@@ -28,7 +28,7 @@ class SiteController extends Controller
         return view('front.index', compact('name', 'age'));
     }
 
-    public function age($name, $year)
+    public function abge($name, $year)
     {
         // dd($name , $year);
 
