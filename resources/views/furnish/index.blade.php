@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home eCommerce Bootstrap HTML Template - Furnish</title>
+    <script type="module" crossorigin src="./assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/css/main.css">
   </head>
   <body>
     <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4 py-3 navbar-custom">
@@ -67,7 +69,7 @@
 							<div class="swiper-slide px-md-8 ">
 								<div class="position-relative text-center">
                   
-									<img src="./assets/images/slider/slider-img-2.png" alt="" class="img-fluid my-5 my-lg-0">
+									<img src="./assets/images/slider-img-2.png" alt="" class="img-fluid my-5 my-lg-0">
                     <div class="text-center position-absolute top-0 start-0 px-lg-11   ">
           <h1 class="fs-1 fst-italic text-secondary">%20 Sell</h1>
           <h2 class="display-4 lh-1">Comfy Sofa Home-Office
@@ -85,7 +87,7 @@
               							<!--Slider-->
 							<div class="swiper-slide px-md-8 ">
 								<div class="position-relative text-center">
-                  <img src="./assets/images/slider/slider-img-1.png" alt="" class="img-fluid my-5 my-lg-0">
+                  <img src="./assets/images/slider-img-1.png" alt="" class="img-fluid my-5 my-lg-0">
                    <div class="text-center position-absolute top-0 start-0 px-lg-11   ">
           <h1 class="fs-1 fst-italic text-secondary">%10 Sell</h1>
           <h2 class="display-4 lh-1">Exchange your old furniture
@@ -104,7 +106,7 @@
 							<div class="swiper-slide px-md-8 ">
 								<div class="position-relative text-center">
                   
-									<img src="./assets/images/slider/slider-img-3.png" alt="" class="img-fluid my-5 my-lg-0">
+									<img src="./assets/images/slider-img-3.png" alt="" class="img-fluid my-5 my-lg-0">
                    <div class="text-center position-absolute top-0 start-0 px-lg-11   ">
           <h1 class="fs-1 fst-italic text-secondary">%25 Sell</h1>
           <h2 class="display-4 lh-1">Crafted royal comfort sofa
@@ -403,6 +405,5 @@
   </div>
 </div>
 
-    <script type="module" src="./assets/js/main.js"></script>
   </body>
 </html>

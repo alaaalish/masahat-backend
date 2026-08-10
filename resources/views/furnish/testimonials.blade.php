@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Testimonials eCommerce Bootstrap HTML Template - Furnish</title>
     
+    <script type="module" crossorigin src="./assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/css/main.css">
   </head>
   <body class="font-sans text-gray-800">
 
@@ -290,6 +292,5 @@
   </div>
 </div>
 
-    <script type="module" src="./assets/js/main.js"></script>
   </body>
 </html>

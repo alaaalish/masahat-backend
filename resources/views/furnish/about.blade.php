@@ -4,7 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About eCommerce Bootstrap HTML Template - Furnish</title>
-
+    
+    <script type="module" crossorigin src="./assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/css/main.css">
   </head>
   <body class="font-sans text-gray-800">
 
@@ -15,7 +17,7 @@
       <span class="" style="letter-spacing: .12rem;">Furnish</span>
       <span>Template</span>
     </span></a>
-
+  
     <div class="mx-auto  d-lg-block d-none">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
          <li class="nav-item">
@@ -30,7 +32,7 @@
           <li class="nav-item">
           <a class="nav-link" href="testimonials.html">Testimonials</a>
         </li>
-
+         
 
         <li class="nav-item">
           <a class="nav-link " href="contact.html" >Contact</a>
@@ -49,7 +51,7 @@
   <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
 </svg>
 </a>
-
+    
     </div>
   </div>
 </nav>
@@ -147,7 +149,7 @@
         <div class="row g-4">
           <div class="col-6 col-md-3">
             <div class="mx-md-8">
-            <img src="./assets/images/avatar/avatar-1.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
+            <img src="./assets/images/avatar-1.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
             </div>
             <div class="lh-1">
             <h3 class=" mb-1 h5">Anna Smith</h3>
@@ -156,7 +158,7 @@
           </div>
           <div class="col-6 col-md-3">
              <div class="mx-md-8">
-            <img src="./assets/images/avatar/avatar-2.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
+            <img src="./assets/images/avatar-2.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
             </div>
             <div class="lh-1">
             <h3 class=" mb-1 h5">
@@ -166,7 +168,7 @@
           </div>
           <div class="col-6 col-md-3">
              <div class="mx-md-8">
-            <img src="./assets/images/avatar/avatar-3.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
+            <img src="./assets/images/avatar-3.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
             </div>
             <div class="lh-1">
             <h3 class=" mb-1 h5">Sarah Johnson</h3>
@@ -175,7 +177,7 @@
           </div>
           <div class="col-6 col-md-3">
             <div class="mx-md-8">
-            <img src="./assets/images/avatar/avatar-4.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
+            <img src="./assets/images/avatar-4.jpg" class="rounded-circle img-fluid mb-3" alt="Team member">
             </div>
             <div class="lh-1">
             <h3 class=" mb-1 h5">David Lee</h3>
@@ -209,10 +211,10 @@
           <div class="row justify-content-center align-items-center pt-lg-8 pb-4">
           <div class="col-lg-6 col-md-6 mb-4">
             <h2 class="display-3 text-white">We Design all over the world</h2>
-
+          
           </div>
-
-
+          
+          
           <div class="col-lg-6 col-md-6 mb-4">
            <div class="d-flex gap-3 justify-content-start justify-content-lg-end">
             <a href="#" class="btn btn-outline-light btn-icon"><i class="bi bi-facebook"></i></a>
@@ -229,8 +231,8 @@
             <span class="h3 fw-light">Info@example.com</span>
           </div>
           </div>
-
-
+          
+          
           <div class="col-lg-6 col-md-6 mb-4">
            <div class="d-flex gap-3 justify-content-lg-end">
            <a href="#" class="btn btn-outline-light">Contact us</a>
@@ -261,7 +263,7 @@
     <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
   </div>
   <div class="offcanvas-body">
-
+    
     <div class="navbar-custom">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
          <li class="nav-item">
@@ -276,7 +278,7 @@
           <li class="nav-item">
           <a class="nav-link" href="testimonials.html">Testimonials</a>
         </li>
-
+         
 
         <li class="nav-item">
           <a class="nav-link " href="contact.html" >Contact</a>
@@ -286,6 +288,5 @@
   </div>
 </div>
 
-    <script type="module" src="./assets/js/main.js"></script>
   </body>
 </html>

@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\DevController;
 use App\Http\Controllers\FurnitureController;
+use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MainController;
 use App\Http\Controllers\PersonalController;
 use App\Http\Controllers\SiteController;
@@ -59,9 +60,9 @@ use Illuminate\Support\Facades\Route;
 //     return 'Home Page Contact';
 // });
 
-Route::get('/', function () {
-    return 'Homepage';
-});
+// Route::get('/', function () {
+//     return 'Homepage';
+// });
 
 // Route::get('/post/1' , function(){
 // return "Post 1 details";
@@ -172,9 +173,15 @@ Route::get('/', function () {
 // });
 
 // Personal Website Routes
-Route::get('/', [PersonalController::class, 'index'])->name('personal.index');
-Route::get('/resume', [PersonalController::class, 'resume'])->name('personal.resume');
-Route::get('/projects', [PersonalController::class, 'projects'])->name('personal.projects');
-Route::get('/contact-us', [PersonalController::class, 'contact'])->name('personal.contact');
+// Route::get('/', [PersonalController::class, 'index'])->name('personal.index');
+// Route::get('/resume', [PersonalController::class, 'resume'])->name('personal.resume');
+// Route::get('/projects', [PersonalController::class, 'projects'])->name('personal.projects');
+// Route::get('/contact-us', [PersonalController::class, 'contact'])->name('personal.contact');
 
-Route::get('/furn' , [FurnitureController::class,'furn']);
+// Route::get('/furn' , [FurnitureController::class,'furn']);
+
+// Route::get('/' ,[HomeController::class,'index'])->name('index');
+// Route::get('/about' ,[HomeController::class,'about'])->name('about');
+// Route::get('/product' ,[HomeController::class,'product'])->name('product');
+// Route::get('/contact' ,[HomeController::class,'contact'])->name('contact');
+// Route::get('/testimonial' ,[HomeController::class,'testimonial'])->name('testimonial');
