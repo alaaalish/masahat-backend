@@ -180,8 +180,8 @@ use Illuminate\Support\Facades\Route;
 
 // Route::get('/furn' , [FurnitureController::class,'furn']);
 
-// Route::get('/' ,[HomeController::class,'index'])->name('index');
-// Route::get('/about' ,[HomeController::class,'about'])->name('about');
-// Route::get('/product' ,[HomeController::class,'product'])->name('product');
-// Route::get('/contact' ,[HomeController::class,'contact'])->name('contact');
-// Route::get('/testimonial' ,[HomeController::class,'testimonial'])->name('testimonial');
+Route::get('/' ,[HomeController::class,'index'])->name('index');
+Route::get('/about' ,[HomeController::class,'about'])->name('about');
+Route::get('/product' ,[HomeController::class,'product'])->name('product');
+Route::get('/contact' ,[HomeController::class,'contact'])->name('contact');
+Route::get('/testimonial' ,[HomeController::class,'testimonial'])->name('testimonial');
